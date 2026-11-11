@@ -1,7 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>README</title>
 <style type="text/css">
-body{
-  font-family: Arial, sans-serif;
-}
+:root{color-scheme:light;}
+body{font-family:"Arial",sans-serif;font-size:12pt;color:#000000;background-color:#FFFFFF;}
+a{color:#0000FF;}
+.markdown-alert>:last-child{margin-bottom:0;}
+.markdown-alert-title{margin-top:0;}
+@media print{body{color:#000;background-color:#fff;}}
+</style>
+<script>
+document.addEventListener("click",function(e){var a=e.target.closest("a");if(a){var h=a.getAttribute("href");if(h&&h.charAt(0)==="#"){e.preventDefault();var t=document.getElementById(decodeURIComponent(h.substring(1)));if(t)t.scrollIntoView();}}});
+window.addEventListener("scroll",function(){if(window.chrome&&chrome.webview)chrome.webview.postMessage("scrollY:"+Math.round(window.scrollY)+":"+Math.max(0,Math.round(document.documentElement.scrollHeight-window.innerHeight)));});
+</script>
+</head>
+<body>
+<style type="text/css">
 img{
   max-width: 100%;
   height: auto;
@@ -169,7 +185,7 @@ pre.mermaid{
 <li>Optional fixed color, grayscale and opacity settings</li>
 </ul>
 <p><strong>Usage:</strong></p>
-<pre><code>SVGToPNG convert -in:&lt;InputPattern&gt; -size:&lt;Sizes&gt; &lt;options&gt;
+<pre style="background-color:#FFFFFF;color:#000000;"><code>SVGToPNG convert -in:&lt;InputPattern&gt; -size:&lt;Sizes&gt; &lt;options&gt;
 Options:
  -color|-c:&lt;color&gt;            Fixed color to apply (e.g. clBlack, #FF0000) ((Optional))
  -grayscale|-g:&lt;grayscale&gt;    Convert to grayscale ((Optional))
@@ -178,10 +194,9 @@ Options:
  -out|-o:&lt;out&gt;                Output folder for generated PNG files ((Optional))
  -size|-s:&lt;size&gt;              PNG sizes separated by comma (e.g. 16,32,48,64) ((Required))
 Examples:
-  SVGToPNG convert -in:&quot;C:\icons\*.svg&quot; -size:32
-  SVGToPNG convert -in:&quot;C:\icons\home.svg&quot; -size:16,32,48,64 -out:&quot;C:\output&quot;
-  SVGToPNG convert -in:&quot;*.svg&quot; -size:256 -grayscale
-</code></pre>
+  SVGToPNG convert -in:"C:\icons\*.svg" -size:32
+  SVGToPNG convert -in:"C:\icons\home.svg" -size:16,32,48,64 -out:"C:\output"
+  SVGToPNG convert -in:"*.svg" -size:256 -grayscale</code></pre>
 <h3 id="support-for-xyplorer">Support for XYplorer</h3>
 <p>As requested by many users of popular shell alternative, the new version supports XYplorer for Thumbnails and Preview Panel: follow the <a href="https://github.com/EtheaDev/SVGShellExtensions/wiki/XYplorer-Support">configuration guide…</a></p>
 <p><img src="./Images/XYplorer_Preview.png" alt="XYplorer" /></p>
@@ -219,6 +234,10 @@ Examples:
 </li>
 </ol>
 <h2 id="release-notes">Release Notes</h2>
+<p>11 Nov 2026: ver. 3.5.4</p>
+<ul>
+<li>Compatibility with Delphi 13.2</li>
+</ul>
 <p>03 Nov 2026: ver. 3.5.3</p>
 <ul>
 <li>SVG Text Editor and preview: they use Ethea SynEdit 3.0.0 (<a href="https://github.com/EtheaDev/SynEdit">https://github.com/EtheaDev/SynEdit</a>), the EtheaDev fork of pyscripter/SynEdit with every unit under the <code>SynEdit.</code> scope</li>
@@ -469,3 +488,5 @@ Portions created by Martin Waldenburg are Copyright © 1998 Martin Waldenburg (M
 Copyright © 2019-2025 Angus Johnson (Boost Software License)</li>
 </ul>
 <!-- raw HTML omitted -->
+</body>
+</html>
